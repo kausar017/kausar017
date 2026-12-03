@@ -1,190 +1,200 @@
+ 
+<!-- ====================================================== -->
+<!--              KAUSAR MIA - GITHUB PROFILE               -->
+<!-- ====================================================== -->
 
-<img src="https://github.com/kausar017/cover-img/blob/main/cover%20GIf.gif?raw=true" alt="WEB-DEVELOPER" style="width: 1200px; height: 45vh;"/>
+<div align="center">
 
-# Hi there 👋,
-# My name is: KAUSAR MIA
-### WEB-DEVELOPER
+<img src="https://github.com/kausar017/cover-img/blob/main/cover%20GIf.gif?raw=true" width="100%" alt="Kausar Mia - Developer Banner" />
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=df54b5&size=50&center=true&vCenter=true&width=600&height=100&lines=HI%F0%9F%98%8E;I'm+Kausar+Mia;A+Student+Developer;A+Problem+Solver" alt="Typing SVG">
+# 👋 Hi, I'm Kausar Mia
 
+### Full-Stack Web Developer | CMS Developer | Software Developer
+
+<p>
+  <a href="https://kausarmia.web.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/kausar017">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kousar-mia-2103ab214/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
-<p align="center">
-  <img alt="GIF" src="https://media1.tenor.com/m/QbGeAiysJkYAAAAC/work-and-sleep-work-sleep.gif" width="500px"/>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C7B7&center=true&vCenter=true&width=650&height=55&lines=Building+Modern+Web+Experiences;Frontend+%26+Full-Stack+Development;CMS+Customization+%26+Development;Always+Learning+New+Technologies" alt="Typing Animation" />
 
-
-###
-
-<h2 align="left">MY Skills</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
 </div>
 
-###
 ---
 
-## 📂 Featured Projects
+## 👨‍💻 About Me
 
-- **[CINE HUB](https://b-10-a10-cine-hub.netlify.app/):** A responsive movie portal with add, delete, and favorite functionalities.
-- **[ECO EXPLORER](https://eco-explorer-assingment9.netlify.app/):** A complete e-commerce solution with cart, payment integration, and user authentication.
-- **[Gadget Heaven](https://gedgat-heven-a8.netlify.app/):** A gadget showcasing platform with user-friendly UI.
+Hello! I'm **Kausar Mia**, a passionate Software Developer from Bangladesh who enjoys building modern, responsive, and user-friendly web applications.
 
+- 💻 Interested in Full-Stack Web Development and Software Engineering.
+- 🎨 Focused on clean UI, responsive design, and user experience.
+- ⚙️ Working with React, Next.js, JavaScript, Node.js, and modern web technologies.
+- 🌐 Experienced in CMS-based website development and customization.
+- 🚀 Currently building **Universal CMS AI Agent**, an AI-powered website development project.
+- 📚 Continuously learning, experimenting, and improving my development skills.
+- 🤝 Interested in collaborating on meaningful projects and open-source development.
 
-
-## 🏅 Achievements
-
-- ![Hackathon Winner](https://img.shields.io/badge/Hackathon-Winner-blue?style=flat-square&logo=hackaday)
-- ![JavaScript Expert](https://img.shields.io/badge/JavaScript-Expert-green?style=flat-square&logo=javascript)
-- ![Open Source Contributor](https://img.shields.io/badge/Open%20Source-Contributor-orange?style=flat-square&logo=github)
+**My goal:** Build useful software, solve real-world problems, and grow as a professional developer.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technologies & Tools
 
-- **Frontend:** HTML, CSS, TailwindCSS, React.js  
-- **Backend:** Node.js, Firebase  
-- **Database:** MongoDB  
-- **Tools:** Git, GitHub, Figma, Photoshop  
+### Frontend Development
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-</div>
-
-###
----
-
-## 📊 GitHub Stats
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=kausar017)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-### Top Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017&theme=radical&langs_count=10" style="width: 100%; height: 200px;" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" alt="Frontend Skills"/>
 </p>
 
+### Backend & Database
 
-
- ## 🪐 GitHub Statistics and Streak
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kausar017&show_icons=true&theme=radical" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kausar017&theme=dark&border_radius=5&hide_border=true" width="48%" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" alt="Backend Skills"/>
 </p>
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=kausar017&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
----
-## 🌐 Connect with Me
-###
 
-<div align="left">
-  <a href="https://web.facebook.com/kausar017" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="52" height="40" alt="facebook logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/kousar-mia-2103ab214/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/md.kousar_mia/?hl=bn" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="01786876781" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
-  <a href="https://discord.com/channels/@me/1324677148849737731" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  </a>
+### Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps" alt="Development Tools"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Universal CMS AI Agent
+
+**An ongoing AI-powered website development project.**
+
+Building an AI agent designed to help automate website development and customization through CMS integrations, starting with Squarespace.
+
+- AI-assisted website development
+- CMS integration through MCP
+- Website editing and customization
+- Automated development workflows
+
+🔗 [View GitHub Repository](https://github.com/kausarkhan01786-star/Squarespace-MCP-Server)
+
+### 2. CINE HUB
+
+A responsive movie portal with movie management, favorites, and interactive features.
+
+🔗 [Live Demo](https://b-10-a10-cine-hub.netlify.app/)
+
+### 3. ECO EXPLORER
+
+An e-commerce project featuring product browsing, cart functionality, authentication, and payment integration.
+
+🔗 [Live Demo](https://eco-explorer-assingment9.netlify.app/)
+
+### 4. Gadget Heaven
+
+A gadget showcase platform with an interactive and user-friendly interface.
+
+🔗 [Live Demo](https://gedgat-heven-a8.netlify.app/)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kausar017&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=kausar017&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+
 </div>
 
-###
 ---
----
-<h2>👋 About Me</h2>
-</br>
-## Hi there! I'm Kausar Mia 👨‍💻
-</br>
-🌟 Aspiring Full-Stack Developer:
-### I'm a passionate programmer with a strong interest in web and software development. My goal is to become a full-stack developer and build innovative and impactful projects.
 
-## 📚 Lifelong Learner:
-#### Currently, I'm diving deep into React.js, Node.js, and JavaScript.
-#### I love learning new technologies and improving my skills every day.
+## 🏆 GitHub Achievements
 
- ## 💼 Freelancing Enthusiast:
-#### I aspire to work on freelance and remote projects to collaborate with clients and teams from around the world.
+<div align="center">
 
-## 🛠️ Tech Stack:
+<img src="https://github-profile-trophy.vercel.app/?username=kausar017&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
 
-## Frontend: HTML, CSS, JavaScript, React.js
-## Backend: Node.js, Express.js
-## Tools: Git, GitHub, VS Code
-
-## 🏠 Hometown:
-#### I’m from Mymensingh, Bangladesh, and currently living in Dhaka.
-
-🎯 Future Goals:
-
-#### Work on large-scale projects and contribute to impactful solutions.
-#### Explore and master new technologies to stay ahead in the tech world.
+</div>
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=kausar017&color=green&style=flat-square)
+## 🐍 Contribution Snake
 
-![GitHub Followers](https://img.shields.io/github/followers/kausar017?style=social&color=purple)
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/kausar017/kausar017/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 
-
-
----
-
-![Dark Mode](https://img.shields.io/badge/Theme-Dark%20Mode-black?style=flat-square&logo=visual-studio-code)
+</div>
 
 ---
 
-<p align="center">Thanks for visiting! 😊</p>
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kausar017&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/kousar-mia-2103ab214/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="https://web.facebook.com/kausar017">
+  <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+
+<a href="https://www.instagram.com/md.kousar_mia/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="https://kausarmia.web.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="https://wa.me/8801786876781">
+  <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+
+</div>
+
+---
+
+## 💡 A Developer's Mindset
+
+> "Great software is built through curiosity, consistency, creativity, and continuous improvement."
+
+- 🌱 Learn something new every day.
+- 🔨 Build projects that solve real problems.
+- 🧠 Focus on problem-solving and clean code.
+- 🚀 Turn ideas into practical applications.
+
+---
+
+<div align="center">
+
+### 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=kausar017&label=Profile%20Views&color=00C7B7&style=for-the-badge" alt="Profile Views"/>
+
+### Thanks for visiting my profile! 💙
+
+**Let's connect, collaborate, and build something amazing!**
+
+⭐ From [Kausar Mia](https://github.com/kausar017)
+
+</div>
