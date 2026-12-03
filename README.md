@@ -176,19 +176,25 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 ## 🤝 Connect With Me
 
-<div align="center">
+## Connect With Me
 
-<a href="https://www.linkedin.com/in/kousar-mia-2103ab214/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<a href="https://web.facebook.com/kausar017"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-
-<a href="https://www.instagram.com/md.kousar_mia/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-
-<a href="https://kausarmia.web.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-
-<a href="https://wa.me/8801786876781"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-
-</div>
+<p align="">
+  <a href="https://web.facebook.com/kausar017" target="_blank" style="margin: 0 12px;">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="32" height="32" alt="Facebook"/>
+  </a>
+  <a href="https://www.instagram.com/md.kousar_mia/" target="_blank" style="margin: 0 12px;">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"/>
+  </a>
+  <a href="https://wa.me/8801786876781" target="_blank" style="margin: 0 12px;">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" height="32" alt="WhatsApp"/>
+  </a>
+ <a href="https://kausarmia.web.app/" target="_blank" style="margin: 0 12px;">
+  <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/globe.svg" width="32" height="32" alt="Portfolio" style="filter: brightness(0) invert(1);"/>
+</a>
+  <a href="https://www.linkedin.com/in/kousar-mia-2103ab214/" target="_blank" style="margin: 0 12px;">
+    <img src="https://s.magecdn.com/social/tc-linkedin.svg" width="32" height="32" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
