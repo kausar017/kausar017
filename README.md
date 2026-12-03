@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://github.com/kausar017/cover-img/blob/main/cover%20GIf.gif?raw=true" width="100%" alt="Kausar Mia - Developer Banner" />
+<img src="https://github.com/kausar017/cover-img/blob/main/cover%20GIf.gif?raw=true" width="100%" hight="70vh" alt="Kausar Mia - Developer Banner" />
 
 # 👋 Hi, I'm Kausar Mia
 
