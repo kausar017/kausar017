@@ -74,19 +74,25 @@ Building an AI agent designed to help automate website development and customiza
 
 🔗 [View GitHub Repository](https://github.com/kausarkhan01786-star/Squarespace-MCP-Server)
 
-### 2. CINE HUB
+### 2. Voice-Maker
+
+VoiceMack is an AI-powered voice studio for turning text into speech and creating audio-first content. It combines text-to-speech tools with background music generation, audio-to-video creation, and an AI assistant.
+
+🔗 [Live Demo](https://voicemacker.netlify.app/)
+
+### 3. CINE HUB
 
 A responsive movie portal with movie management, favorites, and interactive features.
 
 🔗 [Live Demo](https://b-10-a10-cine-hub.netlify.app/)
 
-### 3. ECO EXPLORER
+### 4. ECO EXPLORER
 
 An e-commerce project featuring product browsing, cart functionality, authentication, and payment integration.
 
 🔗 [Live Demo](https://eco-explorer-assingment9.netlify.app/)
 
-### 4. Gadget Heaven
+### 5. Gadget Heaven
 
 A gadget showcase platform with an interactive and user-friendly interface.
 
