@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kausar017/cover-img/main/cover%20GIf.gif" width="100%" height="180" alt="Kausar Mia Developer Banner" />
+<img src="https://raw.githubusercontent.com/kausar017/cover-img/main/cover%20GIf.gif" width="100%" height="350" alt="Kausar Mia Developer Banner" />
 
 # 👋 Hi, I'm Kausar Mia
 
@@ -98,11 +98,9 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kausar017&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=kausar017&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=kausar017&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kausar017&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 
 </div>
 
@@ -112,7 +110,7 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=kausar017&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
+<img src="./.github/assets/trophy.svg" width="100%" alt="Kausar Mia GitHub Trophies"/>
 
 </div>
 
@@ -132,7 +130,7 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kausar017&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kausar017&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
