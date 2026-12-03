@@ -1,31 +1,32 @@
- 
-<!-- ====================================================== -->
-<!--              KAUSAR MIA - GITHUB PROFILE               -->
-<!-- ====================================================== -->
+\<!-- ====================================================== -->
 
-<div align="center">
+\<!--              KAUSAR MIA - GITHUB PROFILE               -->
 
-<img src="https://github.com/kausar017/cover-img/blob/main/cover%20GIf.gif?raw=true" width="100%" hight="70vh" alt="Kausar Mia - Developer Banner" />
+\<!-- ====================================================== -->
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/kausar017/cover-img/main/cover%20GIf.gif](https://raw.git <img src="https://raw.githubusercontent.com/kausar017/cover-img/main/cover%20GIf.gif" width="100%" height="220" alt="Kausar Mia - Developer Banner" />
 
 # 👋 Hi, I'm Kausar Mia
 
 ### Full-Stack Web Developer | CMS Developer | Software Developer
 
-<p>
-  <a href="https://kausarmia.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/kausar017">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kousar-mia-2103ab214/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://kausarmia.web.app/](https://kausarmia.web.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/kausar017](https://github.com/kausar017)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/kousar-mia-2103ab214/](https://www.linkedin.com/in/kousar-mia-2103ab214/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+\</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C7B7&center=true&vCenter=true&width=650&height=55&lines=Building+Modern+Web+Experiences;Frontend+%26+Full-Stack+Development;CMS+Customization+%26+Development;Always+Learning+New+Technologies" alt="Typing Animation" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C7B7&center=true&vCenter=true&width=650&height=55&lines=Building+Modern+Web+Experiences;Frontend+%26+Full-Stack+Development;CMS+Customization+%26+Development;Always+Learning+New+Technologies](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=00C7B7\&center=true\&vCenter=true\&width=650\&height=55\&lines=Building+Modern+Web+Experiences;Frontend+%26+Full-Stack+Development;CMS+Customization+%26+Development;Always+Learning+New+Technologies)" alt="Typing Animation" />
 
-</div>
+\</div>
 
 ---
 
@@ -49,21 +50,21 @@ Hello! I'm **Kausar Mia**, a passionate Software Developer from Bangladesh who e
 
 ### Frontend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" alt="Frontend Skills"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap)" alt="Frontend Skills"/>
+\</p>
 
 ### Backend & Database
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" alt="Backend Skills"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase](https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase)" alt="Backend Skills"/>
+\</p>
 
 ### Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps" alt="Development Tools"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,ps](https://skillicons.dev/icons?i=git,github,vscode,figma,ps)" alt="Development Tools"/>
+\</p>
 
 ---
 
@@ -104,73 +105,71 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kausar017&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kausar017&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=kausar017\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=kausar017&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+\<img width="49%" src="[https://github-readme-streak-stats.demolab.com?user=kausar017&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=kausar017\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=kausar017\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=kausar017&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=kausar017&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=kausar017\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" alt="GitHub Trophies"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🐍 Contribution Snake
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/kausar017/kausar017/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+\<img src="[https://raw.githubusercontent.com/kausar017/kausar017/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/kausar017/kausar017/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%"/>
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kausar017&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=kausar017&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=kausar017\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity Graph"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/kousar-mia-2103ab214/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
+\<a href="[https://www.linkedin.com/in/kousar-mia-2103ab214/](https://www.linkedin.com/in/kousar-mia-2103ab214/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+\</a>
 
-<a href="https://web.facebook.com/kausar017">
-  <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
+\<a href="[https://web.facebook.com/kausar017](https://web.facebook.com/kausar017)">
+&#x20; \<img src="[https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook"/>
+\</a>
 
-<a href="https://www.instagram.com/md.kousar_mia/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+\<a href="[https://www.instagram.com/md.kousar_mia/](https://www.instagram.com/md.kousar_mia/)">
+&#x20; \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>
+\</a>
 
-<a href="https://kausarmia.web.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+\<a href="[https://kausarmia.web.app/](https://kausarmia.web.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+\</a>
 
-<a href="https://wa.me/8801786876781">
-  <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
+\<a href="[https://wa.me/8801786876781](https://wa.me/8801786876781)">   \<img src="[https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/> \</a>
 
-</div>
+\</div>
 
 ---
 
@@ -185,11 +184,11 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 👀 Profile Visitors
 
-<img src="https://komarev.com/ghpvc/?username=kausar017&label=Profile%20Views&color=00C7B7&style=for-the-badge" alt="Profile Views"/>
+\<img src="[https://komarev.com/ghpvc/?username=kausar017&label=Profile%20Views&color=00C7B7&style=for-the-badge](https://komarev.com/ghpvc/?username=kausar017\&label=Profile%20Views\&color=00C7B7\&style=for-the-badge)" alt="Profile Views"/>
 
 ### Thanks for visiting my profile! 💙
 
@@ -197,4 +196,4 @@ A gadget showcase platform with an interactive and user-friendly interface.
 
 ⭐ From [Kausar Mia](https://github.com/kausar017)
 
-</div>
+\</div>
