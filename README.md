@@ -57,6 +57,38 @@ Hello! I'm **Kausar Mia**, a passionate Software Developer from Bangladesh who e
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps" alt="Development Tools"/>
 </p>
 
+### CMS & Website Platforms
+
+<p align="left">
+  <a href="https://www.squarespace.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/squarespace/fff" height="40" alt="Squarespace"/>
+  </a>
+ 
+  <a href="https://www.wix.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/wix/fff" height="40" alt="Wix"/>
+  </a>
+  
+  <a href="https://wordpress.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/wordpress/21759B" height="40" alt="WordPress"/>
+  </a>
+  
+  <a href="https://www.shopify.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/shopify/7AB55C" height="40" alt="Shopify"/>
+  </a>
+  
+  <a href="https://www.gohighlevel.com/" target="_blank">
+    <img src="https://img.shields.io/badge/GoHighLevel-000000?style=flat&logoColor=white" height="40" alt="GoHighLevel"/>
+  </a>
+  
+  <a href="https://www.hubspot.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/hubspot/FF7A59" height="40" alt="HubSpot"/>
+  </a>
+  
+  <a href="https://botble.com/" target="_blank">
+  <img src="https://cdn.simpleicons.org/botblecms" height="40" alt="Botble CMS"/>
+</a>
+</p>
+
 ---
 
 ## 🚀 Featured Projects
